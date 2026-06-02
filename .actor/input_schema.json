@@ -1,0 +1,57 @@
+{
+    "$schema": "https://apify.com/schemas/v1/input.ide.json",
+    "title": "TR Marketplace Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "query": {
+            "title": "Search keyword",
+            "type": "string",
+            "description": "Product to search across marketplaces (e.g. 'kamp çadırı')",
+            "editor": "textfield",
+            "prefill": "kamp çadırı"
+        },
+        "sites": {
+            "title": "Marketplaces",
+            "type": "array",
+            "description": "Which marketplaces to scrape",
+            "editor": "select",
+            "items": {
+                "type": "string",
+                "enum": [
+                    "trendyol",
+                    "hepsiburada",
+                    "n11",
+                    "amazon"
+                ],
+                "enumTitles": [
+                    "Trendyol",
+                    "Hepsiburada",
+                    "n11",
+                    "Amazon TR"
+                ]
+            },
+            "default": [
+                "trendyol",
+                "hepsiburada",
+                "n11",
+                "amazon"
+            ]
+        },
+        "maxItems": {
+            "title": "Max products per site",
+            "type": "integer",
+            "description": "How many products to scrape per marketplace",
+            "default": 24,
+            "minimum": 1,
+            "maximum": 100
+        },
+        "startUrls": {
+            "title": "Custom URLs (optional)",
+            "type": "array",
+            "description": "Direct marketplace search/category URLs (overrides query)",
+            "editor": "requestListSources"
+        }
+    },
+    "required": []
+}

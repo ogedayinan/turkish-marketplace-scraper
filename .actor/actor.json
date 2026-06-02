@@ -1,0 +1,12 @@
+{
+    "actorSpecification": 1,
+    "name": "cinar-scraper",
+    "title": "Trendyol, Hepsiburada & n11 Scraper — TR E-commerce",
+    "description": "Scrape product name, price, rating & review count from Turkey's top marketplaces (Trendyol, Hepsiburada, n11) by keyword. Residential proxies bypass anti-bot. For price comparison, market & competitor research.",
+    "version": "0.1",
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": { "dataset": "./dataset_schema.json" },
+    "dockerfile": "../Dockerfile",
+    "categories": ["E-COMMERCE"]
+}
